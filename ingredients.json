@@ -1,0 +1,1309 @@
+{
+  "format": 1,
+  "version": 1,
+  "updated": "2026-12-31",
+  "changes": [
+    {
+      "version": 1,
+      "date": "2026-12-31",
+      "ids": [],
+      "summary": "First version of the list."
+    }
+  ],
+  "ingredients": [
+    {
+      "id": "benzoyl-peroxide",
+      "name": "Benzoyl peroxide",
+      "otherNames": [
+        "Hydrous benzoyl peroxide"
+      ],
+      "type": "acne",
+      "note": "May help with acne, but it can also dry out or irritate skin.",
+      "details": "Used in store-bought acne products, often for red pimples. It can bleach towels, clothes, and hair.",
+      "terms": [
+        {
+          "term": "Irritation",
+          "definition": "Burning, stinging, dryness, or redness where a product touched the skin."
+        }
+      ],
+      "sources": [
+        {
+          "title": "FDA rules for acne products",
+          "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-D/part-333/subpart-D"
+        },
+        {
+          "title": "StatPearls: Benzoyl peroxide",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK537220/"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "salicylic-acid",
+      "name": "Salicylic acid",
+      "otherNames": [
+        "2-Hydroxybenzoic acid"
+      ],
+      "type": "acne",
+      "note": "May help unclog pores, but it can also dry out or irritate skin.",
+      "details": "Used in store-bought acne products, often for clogged bumps. It is related to aspirin.",
+      "terms": [
+        {
+          "term": "Pores",
+          "definition": "Tiny openings in the skin where oil comes out."
+        },
+        {
+          "term": "Irritation",
+          "definition": "Burning, stinging, dryness, or redness where a product touched the skin."
+        }
+      ],
+      "sources": [
+        {
+          "title": "FDA rules for acne products",
+          "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-D/part-333/subpart-D"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "sulfur",
+      "name": "Sulfur",
+      "otherNames": [
+        "Sulphur",
+        "Colloidal sulfur",
+        "Precipitated sulfur"
+      ],
+      "type": "acne",
+      "note": "May help with acne, but it can also dry out or irritate skin.",
+      "details": "Used in some store-bought acne products. It can have a strong smell.",
+      "terms": [
+        {
+          "term": "Irritation",
+          "definition": "Burning, stinging, dryness, or redness where a product touched the skin."
+        }
+      ],
+      "sources": [
+        {
+          "title": "FDA rules for acne products",
+          "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-D/part-333/subpart-D"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "resorcinol",
+      "name": "Resorcinol",
+      "otherNames": [],
+      "type": "acne",
+      "note": "May help with acne, but it can also irritate skin.",
+      "details": "Used in some acne products, usually together with sulfur.",
+      "terms": [
+        {
+          "term": "Irritation",
+          "definition": "Burning, stinging, dryness, or redness where a product touched the skin."
+        }
+      ],
+      "sources": [
+        {
+          "title": "FDA rules for acne products",
+          "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-D/part-333/subpart-D"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "resorcinol-monoacetate",
+      "name": "Resorcinol monoacetate",
+      "otherNames": [
+        "Resorcinol acetate"
+      ],
+      "type": "acne",
+      "note": "May help with acne, but it can also irritate skin.",
+      "details": "A relative of resorcinol, used in some acne products together with sulfur.",
+      "terms": [
+        {
+          "term": "Irritation",
+          "definition": "Burning, stinging, dryness, or redness where a product touched the skin."
+        }
+      ],
+      "sources": [
+        {
+          "title": "FDA rules for acne products",
+          "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-D/part-333/subpart-D"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "azelaic-acid",
+      "name": "Azelaic acid",
+      "otherNames": [
+        "Nonanedioic acid"
+      ],
+      "type": "acne",
+      "note": "May help with acne, but it can also irritate skin.",
+      "details": "Used for acne and for the dark marks acne can leave. Some strengths need a prescription.",
+      "terms": [
+        {
+          "term": "Irritation",
+          "definition": "Burning, stinging, dryness, or redness where a product touched the skin."
+        },
+        {
+          "term": "Prescription",
+          "definition": "A medicine you can only get with an order from a doctor or other prescriber."
+        }
+      ],
+      "sources": [
+        {
+          "title": "AAFP summary of the dermatology acne guideline",
+          "url": "https://www.aafp.org/pubs/afp/issues/2025/1100/practice-guidelines-acne-management.html"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "mandelic-acid",
+      "name": "Mandelic acid",
+      "otherNames": [],
+      "type": "acne",
+      "note": "May help loosen dead skin, but it can also irritate.",
+      "details": "An exfoliant in the same family as glycolic acid.",
+      "terms": [
+        {
+          "term": "Exfoliant",
+          "definition": "Something that loosens dead skin cells on the surface."
+        },
+        {
+          "term": "Irritation",
+          "definition": "Burning, stinging, dryness, or redness where a product touched the skin."
+        }
+      ],
+      "sources": [],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "glycolic-acid",
+      "name": "Glycolic acid",
+      "otherNames": [
+        "Hydroxyacetic acid"
+      ],
+      "type": "acne",
+      "note": "May help loosen dead skin, but it can also irritate and make skin burn faster in the sun.",
+      "details": "An exfoliant. The FDA suggests a sunburn warning on products like this.",
+      "terms": [
+        {
+          "term": "Exfoliant",
+          "definition": "Something that loosens dead skin cells on the surface."
+        },
+        {
+          "term": "Irritation",
+          "definition": "Burning, stinging, dryness, or redness where a product touched the skin."
+        }
+      ],
+      "sources": [
+        {
+          "title": "FDA: Alpha hydroxy acids",
+          "url": "https://www.fda.gov/cosmetics/cosmetic-ingredients/alpha-hydroxy-acids"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "lactic-acid",
+      "name": "Lactic acid",
+      "otherNames": [],
+      "type": "acne",
+      "note": "May help loosen dead skin, but it can also irritate and make skin burn faster in the sun.",
+      "details": "An exfoliant. The FDA suggests a sunburn warning on products like this.",
+      "terms": [
+        {
+          "term": "Exfoliant",
+          "definition": "Something that loosens dead skin cells on the surface."
+        },
+        {
+          "term": "Irritation",
+          "definition": "Burning, stinging, dryness, or redness where a product touched the skin."
+        }
+      ],
+      "sources": [
+        {
+          "title": "FDA: Alpha hydroxy acids",
+          "url": "https://www.fda.gov/cosmetics/cosmetic-ingredients/alpha-hydroxy-acids"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "adapalene",
+      "name": "Adapalene",
+      "otherNames": [],
+      "type": "retinoid",
+      "note": "May help with acne, but it can also dry out or irritate skin.",
+      "details": "A retinoid made for acne. Some strengths are sold without a prescription.",
+      "terms": [
+        {
+          "term": "Retinoid",
+          "definition": "A group of ingredients related to vitamin A."
+        },
+        {
+          "term": "Irritation",
+          "definition": "Burning, stinging, dryness, or redness where a product touched the skin."
+        }
+      ],
+      "sources": [
+        {
+          "title": "DailyMed: Adapalene gel label",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2c1cdc03-087d-43b0-b0b3-503a35398a53"
+        },
+        {
+          "title": "American Academy of Dermatology: Pregnancy skin care",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/routine/pregnancy-skin-care"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "retinol",
+      "name": "Retinol",
+      "otherNames": [
+        "Vitamin A"
+      ],
+      "type": "retinoid",
+      "note": "May help smooth skin, but it can also dry out or irritate it.",
+      "details": "A retinoid found in many store-bought creams.",
+      "terms": [
+        {
+          "term": "Retinoid",
+          "definition": "A group of ingredients related to vitamin A."
+        },
+        {
+          "term": "Irritation",
+          "definition": "Burning, stinging, dryness, or redness where a product touched the skin."
+        }
+      ],
+      "sources": [
+        {
+          "title": "American Academy of Dermatology: Pregnancy skin care",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/routine/pregnancy-skin-care"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "retinal",
+      "name": "Retinal",
+      "otherNames": [
+        "Retinaldehyde"
+      ],
+      "type": "retinoid",
+      "note": "May help smooth skin, but it can also dry out or irritate it.",
+      "details": "A retinoid found in some store-bought creams.",
+      "terms": [
+        {
+          "term": "Retinoid",
+          "definition": "A group of ingredients related to vitamin A."
+        },
+        {
+          "term": "Irritation",
+          "definition": "Burning, stinging, dryness, or redness where a product touched the skin."
+        }
+      ],
+      "sources": [],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "retinyl-palmitate",
+      "name": "Retinyl palmitate",
+      "otherNames": [
+        "Vitamin A palmitate"
+      ],
+      "type": "retinoid",
+      "note": "A mild relative of retinol that can still irritate some skin.",
+      "details": "A retinoid found in many store-bought creams.",
+      "terms": [
+        {
+          "term": "Retinoid",
+          "definition": "A group of ingredients related to vitamin A."
+        },
+        {
+          "term": "Irritation",
+          "definition": "Burning, stinging, dryness, or redness where a product touched the skin."
+        }
+      ],
+      "sources": [],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "tretinoin",
+      "name": "Tretinoin",
+      "otherNames": [
+        "Retinoic acid",
+        "All-trans retinoic acid"
+      ],
+      "type": "retinoid",
+      "note": "A prescription acne medicine that can also dry out or irritate skin.",
+      "details": "A prescription retinoid. Use it only the way your prescriber told you.",
+      "terms": [
+        {
+          "term": "Retinoid",
+          "definition": "A group of ingredients related to vitamin A."
+        },
+        {
+          "term": "Prescription",
+          "definition": "A medicine you can only get with an order from a doctor or other prescriber."
+        },
+        {
+          "term": "Irritation",
+          "definition": "Burning, stinging, dryness, or redness where a product touched the skin."
+        }
+      ],
+      "sources": [
+        {
+          "title": "American Academy of Dermatology: Pregnancy skin care",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/routine/pregnancy-skin-care"
+        },
+        {
+          "title": "MSD Manual: Medications used to treat acne",
+          "url": "https://www.msdmanuals.com/home/multimedia/table/medications-used-to-treat-acne"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "tazarotene",
+      "name": "Tazarotene",
+      "otherNames": [],
+      "type": "retinoid",
+      "note": "A prescription acne medicine that can also dry out or irritate skin.",
+      "details": "A prescription retinoid. Use it only the way your prescriber told you.",
+      "terms": [
+        {
+          "term": "Retinoid",
+          "definition": "A group of ingredients related to vitamin A."
+        },
+        {
+          "term": "Prescription",
+          "definition": "A medicine you can only get with an order from a doctor or other prescriber."
+        },
+        {
+          "term": "Irritation",
+          "definition": "Burning, stinging, dryness, or redness where a product touched the skin."
+        }
+      ],
+      "sources": [
+        {
+          "title": "American Academy of Dermatology: Pregnancy skin care",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/routine/pregnancy-skin-care"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "trifarotene",
+      "name": "Trifarotene",
+      "otherNames": [],
+      "type": "retinoid",
+      "note": "A prescription acne medicine that can also dry out or irritate skin.",
+      "details": "A prescription retinoid. Use it only the way your prescriber told you.",
+      "terms": [
+        {
+          "term": "Retinoid",
+          "definition": "A group of ingredients related to vitamin A."
+        },
+        {
+          "term": "Prescription",
+          "definition": "A medicine you can only get with an order from a doctor or other prescriber."
+        },
+        {
+          "term": "Irritation",
+          "definition": "Burning, stinging, dryness, or redness where a product touched the skin."
+        }
+      ],
+      "sources": [],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "isotretinoin",
+      "name": "Isotretinoin",
+      "otherNames": [
+        "13-cis-retinoic acid"
+      ],
+      "type": "retinoid",
+      "note": "A strong prescription acne medicine that needs a doctor watching over it.",
+      "details": "Usually a pill for severe acne. It can seriously harm an unborn baby.",
+      "terms": [
+        {
+          "term": "Retinoid",
+          "definition": "A group of ingredients related to vitamin A."
+        },
+        {
+          "term": "Prescription",
+          "definition": "A medicine you can only get with an order from a doctor or other prescriber."
+        }
+      ],
+      "sources": [
+        {
+          "title": "MSD Manual: Medications used to treat acne",
+          "url": "https://www.msdmanuals.com/home/multimedia/table/medications-used-to-treat-acne"
+        },
+        {
+          "title": "American Academy of Dermatology: Pregnancy skin care",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/routine/pregnancy-skin-care"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "clindamycin",
+      "name": "Clindamycin",
+      "otherNames": [
+        "Clindamycin phosphate"
+      ],
+      "type": "prescription",
+      "note": "A prescription medicine, so use it only the way your prescriber told you.",
+      "details": "An antibiotic used on the skin for acne, often along with benzoyl peroxide.",
+      "terms": [
+        {
+          "term": "Antibiotic",
+          "definition": "A medicine that works against bacteria."
+        },
+        {
+          "term": "Prescription",
+          "definition": "A medicine you can only get with an order from a doctor or other prescriber."
+        }
+      ],
+      "sources": [
+        {
+          "title": "MSD Manual: Medications used to treat acne",
+          "url": "https://www.msdmanuals.com/home/multimedia/table/medications-used-to-treat-acne"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "dapsone",
+      "name": "Dapsone",
+      "otherNames": [],
+      "type": "prescription",
+      "note": "A prescription medicine, so use it only the way your prescriber told you.",
+      "details": "A gel used on the skin for acne.",
+      "terms": [
+        {
+          "term": "Prescription",
+          "definition": "A medicine you can only get with an order from a doctor or other prescriber."
+        }
+      ],
+      "sources": [
+        {
+          "title": "MSD Manual: Medications used to treat acne",
+          "url": "https://www.msdmanuals.com/home/multimedia/table/medications-used-to-treat-acne"
+        },
+        {
+          "title": "DailyMed: Dapsone gel label",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2151f538-0a68-4d71-e063-6294a90ad085"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "clascoterone",
+      "name": "Clascoterone",
+      "otherNames": [],
+      "type": "prescription",
+      "note": "A prescription medicine, so use it only the way your prescriber told you.",
+      "details": "A cream used on the skin for acne.",
+      "terms": [
+        {
+          "term": "Prescription",
+          "definition": "A medicine you can only get with an order from a doctor or other prescriber."
+        }
+      ],
+      "sources": [
+        {
+          "title": "MSD Manual: Medications used to treat acne",
+          "url": "https://www.msdmanuals.com/home/multimedia/table/medications-used-to-treat-acne"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "hydroquinone",
+      "name": "Hydroquinone",
+      "otherNames": [],
+      "type": "prescription",
+      "note": "A skin-lightening medicine, so ask a doctor before using it.",
+      "details": "Used on dark marks. It is on dermatologists’ lists of things to avoid in pregnancy.",
+      "terms": [
+        {
+          "term": "Prescription",
+          "definition": "A medicine you can only get with an order from a doctor or other prescriber."
+        }
+      ],
+      "sources": [
+        {
+          "title": "American Academy of Dermatology: Pregnancy skin care",
+          "url": "https://www.aad.org/public/everyday-care/skin-care-secrets/routine/pregnancy-skin-care"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "gluconolactone",
+      "name": "Gluconolactone",
+      "otherNames": [
+        "Glucono delta-lactone"
+      ],
+      "type": "gentle_exfoliant",
+      "note": "A gentler exfoliant that can still irritate some skin.",
+      "details": "Often sold as a milder choice than glycolic acid. We have not found strong independent proof yet.",
+      "terms": [
+        {
+          "term": "Exfoliant",
+          "definition": "Something that loosens dead skin cells on the surface."
+        },
+        {
+          "term": "Irritation",
+          "definition": "Burning, stinging, dryness, or redness where a product touched the skin."
+        }
+      ],
+      "sources": [],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "lactobionic-acid",
+      "name": "Lactobionic acid",
+      "otherNames": [],
+      "type": "gentle_exfoliant",
+      "note": "A gentler exfoliant that can still irritate some skin.",
+      "details": "Often sold as a milder choice than glycolic acid. We have not found strong independent proof yet.",
+      "terms": [
+        {
+          "term": "Exfoliant",
+          "definition": "Something that loosens dead skin cells on the surface."
+        },
+        {
+          "term": "Irritation",
+          "definition": "Burning, stinging, dryness, or redness where a product touched the skin."
+        }
+      ],
+      "sources": [],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "niacinamide",
+      "name": "Niacinamide",
+      "otherNames": [
+        "Nicotinamide",
+        "Vitamin B3"
+      ],
+      "type": "support",
+      "note": "Often used to support skin, but it is not an acne treatment.",
+      "details": "A form of vitamin B3 found in many creams and serums.",
+      "terms": [],
+      "sources": [],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "ceramides",
+      "name": "Ceramides",
+      "otherNames": [
+        "Ceramide",
+        "Ceramide NP",
+        "Ceramide AP",
+        "Ceramide EOP",
+        "Ceramide NS",
+        "Ceramide NG",
+        "Ceramide AS"
+      ],
+      "type": "support",
+      "note": "Helps skin hold on to water.",
+      "details": "Fats that are also found naturally in skin.",
+      "terms": [
+        {
+          "term": "Moisturizer",
+          "definition": "Something that helps skin hold on to water."
+        }
+      ],
+      "sources": [],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "glycerin",
+      "name": "Glycerin",
+      "otherNames": [
+        "Glycerine",
+        "Glycerol",
+        "Vegetable glycerin"
+      ],
+      "type": "support",
+      "note": "Helps skin feel soft and moisturized.",
+      "details": "A common support ingredient, not an acne treatment.",
+      "terms": [
+        {
+          "term": "Moisturizer",
+          "definition": "Something that helps skin hold on to water."
+        }
+      ],
+      "sources": [],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "hyaluronic-acid",
+      "name": "Hyaluronic acid",
+      "otherNames": [],
+      "type": "support",
+      "note": "Helps skin feel soft and moisturized.",
+      "details": "A common support ingredient, not an acne treatment.",
+      "terms": [
+        {
+          "term": "Moisturizer",
+          "definition": "Something that helps skin hold on to water."
+        }
+      ],
+      "sources": [],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "sodium-hyaluronate",
+      "name": "Sodium hyaluronate",
+      "otherNames": [],
+      "type": "support",
+      "note": "Helps skin feel soft and moisturized.",
+      "details": "A common support ingredient, not an acne treatment.",
+      "terms": [
+        {
+          "term": "Moisturizer",
+          "definition": "Something that helps skin hold on to water."
+        }
+      ],
+      "sources": [],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "squalane",
+      "name": "Squalane",
+      "otherNames": [],
+      "type": "support",
+      "note": "Helps skin feel soft and moisturized.",
+      "details": "A common support ingredient, not an acne treatment.",
+      "terms": [
+        {
+          "term": "Moisturizer",
+          "definition": "Something that helps skin hold on to water."
+        }
+      ],
+      "sources": [],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "panthenol",
+      "name": "Panthenol",
+      "otherNames": [
+        "Provitamin B5",
+        "Pro-vitamin B5",
+        "D-Panthenol"
+      ],
+      "type": "support",
+      "note": "Helps skin feel soft and moisturized.",
+      "details": "A common support ingredient, not an acne treatment.",
+      "terms": [
+        {
+          "term": "Moisturizer",
+          "definition": "Something that helps skin hold on to water."
+        }
+      ],
+      "sources": [],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "allantoin",
+      "name": "Allantoin",
+      "otherNames": [],
+      "type": "support",
+      "note": "Helps skin feel soft and moisturized.",
+      "details": "A common support ingredient, not an acne treatment.",
+      "terms": [
+        {
+          "term": "Moisturizer",
+          "definition": "Something that helps skin hold on to water."
+        }
+      ],
+      "sources": [],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "petrolatum",
+      "name": "Petrolatum",
+      "otherNames": [
+        "Petroleum jelly",
+        "White petrolatum"
+      ],
+      "type": "support",
+      "note": "Helps seal water into the skin.",
+      "details": "A thick, greasy ointment. It is a support ingredient, not an acne treatment.",
+      "terms": [
+        {
+          "term": "Moisturizer",
+          "definition": "Something that helps skin hold on to water."
+        }
+      ],
+      "sources": [],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "fragrance",
+      "name": "Fragrance",
+      "otherNames": [
+        "Parfum",
+        "Perfume"
+      ],
+      "type": "allergen",
+      "note": "A scent mix that can bother sensitive skin or cause allergies in some people.",
+      "details": "One word on a label can stand for many scent ingredients.",
+      "terms": [
+        {
+          "term": "Allergy",
+          "definition": "When the body reacts to something that does not bother most people, often with an itchy rash."
+        },
+        {
+          "term": "Irritation",
+          "definition": "Burning, stinging, dryness, or redness where a product touched the skin."
+        }
+      ],
+      "sources": [
+        {
+          "title": "FDA: Allergens in cosmetics",
+          "url": "https://www.fda.gov/cosmetics/cosmetic-ingredients/allergens-cosmetics"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "essential-oils",
+      "name": "Essential oils",
+      "otherNames": [
+        "Essential oil",
+        "Lavandula Angustifolia (Lavender) Oil",
+        "Lavandula Angustifolia Oil",
+        "Lavender Oil",
+        "Lavender Essential Oil",
+        "Melaleuca Alternifolia (Tea Tree) Leaf Oil",
+        "Melaleuca Alternifolia Leaf Oil",
+        "Tea Tree Oil",
+        "Tea Tree Essential Oil",
+        "Mentha Piperita (Peppermint) Oil",
+        "Mentha Piperita Oil",
+        "Peppermint Oil",
+        "Eucalyptus Globulus Leaf Oil",
+        "Eucalyptus Oil",
+        "Rosmarinus Officinalis (Rosemary) Leaf Oil",
+        "Rosmarinus Officinalis Leaf Oil",
+        "Rosemary Oil",
+        "Citrus Limon (Lemon) Peel Oil",
+        "Citrus Limon Peel Oil",
+        "Lemon Oil",
+        "Lemon Peel Oil",
+        "Citrus Aurantium Dulcis (Orange) Peel Oil",
+        "Citrus Aurantium Dulcis Peel Oil",
+        "Orange Oil",
+        "Orange Peel Oil",
+        "Citrus Aurantium Bergamia (Bergamot) Fruit Oil",
+        "Citrus Aurantium Bergamia Fruit Oil",
+        "Bergamot Oil",
+        "Cananga Odorata Flower Oil",
+        "Ylang Ylang Oil"
+      ],
+      "type": "allergen",
+      "note": "Strongly scented plant oils that can bother sensitive skin or cause allergies in some people.",
+      "details": "This covers common ones, such as lavender, tea tree, peppermint, and citrus oils. It does not cover them all.",
+      "terms": [
+        {
+          "term": "Allergy",
+          "definition": "When the body reacts to something that does not bother most people, often with an itchy rash."
+        },
+        {
+          "term": "Irritation",
+          "definition": "Burning, stinging, dryness, or redness where a product touched the skin."
+        }
+      ],
+      "sources": [],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "denatured-alcohol",
+      "name": "Denatured alcohol",
+      "otherNames": [
+        "Alcohol denat",
+        "SD alcohol",
+        "Specially denatured alcohol",
+        "SD alcohol 40",
+        "SD alcohol 40-A",
+        "SD alcohol 40-B",
+        "SD alcohol 40-C",
+        "SD alcohol 39",
+        "SD alcohol 39-A",
+        "SD alcohol 39-B",
+        "SD alcohol 39-C",
+        "SD alcohol 38-B",
+        "SD alcohol 3-A",
+        "SD alcohol 23-A"
+      ],
+      "type": "allergen",
+      "note": "A fast-drying alcohol that can sting or dry out sensitive skin.",
+      "details": "Cetyl, cetearyl, and stearyl alcohol are different. They are not drying alcohols.",
+      "terms": [
+        {
+          "term": "Irritation",
+          "definition": "Burning, stinging, dryness, or redness where a product touched the skin."
+        }
+      ],
+      "sources": [],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "methylisothiazolinone",
+      "name": "Methylisothiazolinone",
+      "otherNames": [
+        "2-Methyl-4-isothiazolin-3-one"
+      ],
+      "type": "allergen",
+      "note": "A preservative that can cause skin allergies in some people.",
+      "details": "Used to keep germs out of products that contain water.",
+      "terms": [
+        {
+          "term": "Preservative",
+          "definition": "Something that keeps germs from growing in a product."
+        },
+        {
+          "term": "Allergy",
+          "definition": "When the body reacts to something that does not bother most people, often with an itchy rash."
+        }
+      ],
+      "sources": [
+        {
+          "title": "FDA: Allergens in cosmetics",
+          "url": "https://www.fda.gov/cosmetics/cosmetic-ingredients/allergens-cosmetics"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "methylchloroisothiazolinone",
+      "name": "Methylchloroisothiazolinone",
+      "otherNames": [
+        "5-Chloro-2-methyl-4-isothiazolin-3-one"
+      ],
+      "type": "allergen",
+      "note": "A preservative that can cause skin allergies in some people.",
+      "details": "Often used together with methylisothiazolinone.",
+      "terms": [
+        {
+          "term": "Preservative",
+          "definition": "Something that keeps germs from growing in a product."
+        },
+        {
+          "term": "Allergy",
+          "definition": "When the body reacts to something that does not bother most people, often with an itchy rash."
+        }
+      ],
+      "sources": [
+        {
+          "title": "FDA: Allergens in cosmetics",
+          "url": "https://www.fda.gov/cosmetics/cosmetic-ingredients/allergens-cosmetics"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "dmdm-hydantoin",
+      "name": "DMDM hydantoin",
+      "otherNames": [],
+      "type": "allergen",
+      "note": "A preservative that slowly releases formaldehyde, which can cause skin allergies in some people.",
+      "details": "Used to keep germs out of products that contain water.",
+      "terms": [
+        {
+          "term": "Preservative",
+          "definition": "Something that keeps germs from growing in a product."
+        },
+        {
+          "term": "Formaldehyde",
+          "definition": "A chemical that some preservatives slowly give off. Some people are allergic to it."
+        },
+        {
+          "term": "Allergy",
+          "definition": "When the body reacts to something that does not bother most people, often with an itchy rash."
+        }
+      ],
+      "sources": [
+        {
+          "title": "FDA: Allergens in cosmetics",
+          "url": "https://www.fda.gov/cosmetics/cosmetic-ingredients/allergens-cosmetics"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "quaternium-15",
+      "name": "Quaternium-15",
+      "otherNames": [],
+      "type": "allergen",
+      "note": "A preservative that slowly releases formaldehyde, which can cause skin allergies in some people.",
+      "details": "Used to keep germs out of products that contain water.",
+      "terms": [
+        {
+          "term": "Preservative",
+          "definition": "Something that keeps germs from growing in a product."
+        },
+        {
+          "term": "Formaldehyde",
+          "definition": "A chemical that some preservatives slowly give off. Some people are allergic to it."
+        },
+        {
+          "term": "Allergy",
+          "definition": "When the body reacts to something that does not bother most people, often with an itchy rash."
+        }
+      ],
+      "sources": [
+        {
+          "title": "DermNet: Allergy to quaternium-15",
+          "url": "https://dermnetnz.org/topics/allergy-to-quaternium-15"
+        },
+        {
+          "title": "FDA: Allergens in cosmetics",
+          "url": "https://www.fda.gov/cosmetics/cosmetic-ingredients/allergens-cosmetics"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "imidazolidinyl-urea",
+      "name": "Imidazolidinyl urea",
+      "otherNames": [],
+      "type": "allergen",
+      "note": "A preservative that slowly releases formaldehyde, which can cause skin allergies in some people.",
+      "details": "Used to keep germs out of products that contain water.",
+      "terms": [
+        {
+          "term": "Preservative",
+          "definition": "Something that keeps germs from growing in a product."
+        },
+        {
+          "term": "Formaldehyde",
+          "definition": "A chemical that some preservatives slowly give off. Some people are allergic to it."
+        },
+        {
+          "term": "Allergy",
+          "definition": "When the body reacts to something that does not bother most people, often with an itchy rash."
+        }
+      ],
+      "sources": [
+        {
+          "title": "FDA: Allergens in cosmetics",
+          "url": "https://www.fda.gov/cosmetics/cosmetic-ingredients/allergens-cosmetics"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "diazolidinyl-urea",
+      "name": "Diazolidinyl urea",
+      "otherNames": [],
+      "type": "allergen",
+      "note": "A preservative that slowly releases formaldehyde, which can cause skin allergies in some people.",
+      "details": "Used to keep germs out of products that contain water.",
+      "terms": [
+        {
+          "term": "Preservative",
+          "definition": "Something that keeps germs from growing in a product."
+        },
+        {
+          "term": "Formaldehyde",
+          "definition": "A chemical that some preservatives slowly give off. Some people are allergic to it."
+        },
+        {
+          "term": "Allergy",
+          "definition": "When the body reacts to something that does not bother most people, often with an itchy rash."
+        }
+      ],
+      "sources": [
+        {
+          "title": "PubMed: Non-fragrance allergens in cosmetic products",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21951136/"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "iodopropynyl-butylcarbamate",
+      "name": "Iodopropynyl butylcarbamate",
+      "otherNames": [
+        "IPBC"
+      ],
+      "type": "allergen",
+      "note": "A preservative that can cause skin allergies in some people.",
+      "details": "Used to keep germs out of products that contain water.",
+      "terms": [
+        {
+          "term": "Preservative",
+          "definition": "Something that keeps germs from growing in a product."
+        },
+        {
+          "term": "Allergy",
+          "definition": "When the body reacts to something that does not bother most people, often with an itchy rash."
+        }
+      ],
+      "sources": [],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "lanolin",
+      "name": "Lanolin",
+      "otherNames": [
+        "Wool wax",
+        "Wool fat",
+        "Wool alcohols"
+      ],
+      "type": "allergen",
+      "note": "Can cause skin allergies in some people.",
+      "details": "A thick, waxy moisturizer that comes from sheep’s wool.",
+      "terms": [
+        {
+          "term": "Allergy",
+          "definition": "When the body reacts to something that does not bother most people, often with an itchy rash."
+        }
+      ],
+      "sources": [],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "balsam-of-peru",
+      "name": "Balsam of Peru",
+      "otherNames": [
+        "Myroxylon pereirae",
+        "Myroxylon Balsamum Pereirae Balsam",
+        "Peru balsam"
+      ],
+      "type": "allergen",
+      "note": "Can cause skin allergies in some people.",
+      "details": "A sticky, scented tree resin.",
+      "terms": [
+        {
+          "term": "Allergy",
+          "definition": "When the body reacts to something that does not bother most people, often with an itchy rash."
+        }
+      ],
+      "sources": [],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "propolis",
+      "name": "Propolis",
+      "otherNames": [
+        "Propolis extract",
+        "Propolis cera",
+        "Bee propolis"
+      ],
+      "type": "allergen",
+      "note": "Can cause skin allergies in some people.",
+      "details": "A sticky material that bees make.",
+      "terms": [
+        {
+          "term": "Allergy",
+          "definition": "When the body reacts to something that does not bother most people, often with an itchy rash."
+        }
+      ],
+      "sources": [],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "limonene",
+      "name": "Limonene",
+      "otherNames": [
+        "D-Limonene"
+      ],
+      "type": "allergen",
+      "note": "Can cause skin allergies in some people.",
+      "details": "A scent ingredient found in citrus oils.",
+      "terms": [
+        {
+          "term": "Allergy",
+          "definition": "When the body reacts to something that does not bother most people, often with an itchy rash."
+        }
+      ],
+      "sources": [
+        {
+          "title": "FDA: Allergens in cosmetics",
+          "url": "https://www.fda.gov/cosmetics/cosmetic-ingredients/allergens-cosmetics"
+        },
+        {
+          "title": "California Department of Public Health: Fragrance allergens",
+          "url": "https://www.cdph.ca.gov/Programs/CCDPHP/DEODC/OHB/CSCP/CDPH%20Document%20Library/FragranceAllergensinCosmeticsFactsheet.pdf"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "linalool",
+      "name": "Linalool",
+      "otherNames": [],
+      "type": "allergen",
+      "note": "Can cause skin allergies in some people.",
+      "details": "A scent ingredient found in lavender and many other plants.",
+      "terms": [
+        {
+          "term": "Allergy",
+          "definition": "When the body reacts to something that does not bother most people, often with an itchy rash."
+        }
+      ],
+      "sources": [
+        {
+          "title": "FDA: Allergens in cosmetics",
+          "url": "https://www.fda.gov/cosmetics/cosmetic-ingredients/allergens-cosmetics"
+        },
+        {
+          "title": "California Department of Public Health: Fragrance allergens",
+          "url": "https://www.cdph.ca.gov/Programs/CCDPHP/DEODC/OHB/CSCP/CDPH%20Document%20Library/FragranceAllergensinCosmeticsFactsheet.pdf"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "cocamidopropyl-betaine",
+      "name": "Cocamidopropyl betaine",
+      "otherNames": [],
+      "type": "allergen",
+      "note": "A cleaning ingredient that can cause skin allergies in some people.",
+      "details": "Used to make foam in washes and shampoos.",
+      "terms": [
+        {
+          "term": "Surfactant",
+          "definition": "A cleaning ingredient that helps water lift away oil and dirt."
+        },
+        {
+          "term": "Allergy",
+          "definition": "When the body reacts to something that does not bother most people, often with an itchy rash."
+        }
+      ],
+      "sources": [],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "propylene-glycol",
+      "name": "Propylene glycol",
+      "otherNames": [],
+      "type": "allergen",
+      "note": "Can irritate skin or cause allergies in some people.",
+      "details": "Used to keep products moist and help them mix. It is not the same as butylene glycol.",
+      "terms": [
+        {
+          "term": "Irritation",
+          "definition": "Burning, stinging, dryness, or redness where a product touched the skin."
+        },
+        {
+          "term": "Allergy",
+          "definition": "When the body reacts to something that does not bother most people, often with an itchy rash."
+        }
+      ],
+      "sources": [],
+      "lastChecked": null,
+      "status": "needs_review"
+    }
+  ],
+  "combinations": [
+    {
+      "id": "benzoyl-peroxide+dapsone",
+      "a": "benzoyl-peroxide",
+      "b": "dapsone",
+      "effect": "Together they can turn skin or facial hair yellow or orange for a while.",
+      "sources": [
+        {
+          "title": "DailyMed: Dapsone gel label",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2151f538-0a68-4d71-e063-6294a90ad085"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "benzoyl-peroxide+hydroquinone",
+      "a": "benzoyl-peroxide",
+      "b": "hydroquinone",
+      "effect": "Used on the same spot, they can leave a dark stain on the skin for a while.",
+      "sources": [
+        {
+          "title": "PDR: Adapalene and benzoyl peroxide",
+          "url": "https://www.pdr.net/drug-summary/Epiduo-adapalene-benzoyl-peroxide-2490"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "benzoyl-peroxide+tretinoin",
+      "a": "benzoyl-peroxide",
+      "b": "tretinoin",
+      "effect": "Together they can irritate skin more, and some tretinoin products may work less well.",
+      "sources": [
+        {
+          "title": "StatPearls: Benzoyl peroxide",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK537220/"
+        },
+        {
+          "title": "PubMed Central: Tretinoin gel mixed with benzoyl peroxide",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2958193"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    }
+  ]
+}
