@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": 3,
+  "version": 4,
   "updated": "2027-01-02",
   "changes": [
     {
@@ -642,6 +642,22 @@
         "red-40"
       ],
       "summary": "Added plain explanations for 167 more ingredients, with pimple patches and willow bark."
+    },
+    {
+      "version": 4,
+      "date": "2027-01-02",
+      "ids": [
+        "lysolecithin",
+        "sodium-anisate",
+        "caprooyl-phytosphingosine",
+        "caprooyl-sphingosine",
+        "behenic-acid",
+        "ppg-15-stearyl-ether",
+        "hydroxypropyl-cyclodextrin",
+        "hydrochloric-acid",
+        "ceramides"
+      ],
+      "summary": "Added plain explanations for 8 more ingredients, and one more ceramide."
     }
   ],
   "ingredients": [
@@ -1275,7 +1291,8 @@
         "Ceramide 3",
         "Ceramide 1",
         "Ceramide 6 II",
-        "Ceramide NS dilaurate"
+        "Ceramide NS dilaurate",
+        "Ceramide EOS"
       ],
       "type": "support",
       "note": "Helps skin hold on to water.",
@@ -12734,6 +12751,142 @@
         {
           "title": "Memorial Sloan Kettering: Willow bark",
           "url": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/willow-bark"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "lysolecithin",
+      "name": "Lysolecithin",
+      "otherNames": [],
+      "type": "support",
+      "note": "Helps the oil and water in a product stay mixed.",
+      "details": "Made from lecithin.",
+      "terms": [],
+      "sources": [
+        {
+          "title": "COSMILE Europe ingredient database",
+          "url": "https://cosmileeurope.eu/inci/detail/8463/lysolecithin/"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "sodium-anisate",
+      "name": "Sodium anisate",
+      "otherNames": [],
+      "type": "support",
+      "note": "A preservative. It keeps germs from growing in the product.",
+      "details": "It can also be used for scent.",
+      "terms": [],
+      "sources": [
+        {
+          "title": "COSMILE Europe ingredient database",
+          "url": "https://cosmileeurope.eu/inci/detail/14546/sodium-anisate/"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "caprooyl-phytosphingosine",
+      "name": "Caprooyl phytosphingosine",
+      "otherNames": [],
+      "type": "support",
+      "note": "Used to condition skin.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "COSMILE Europe ingredient database",
+          "url": "https://cosmileeurope.eu/inci/detail/2564/caprooyl-phytosphingosine/"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "caprooyl-sphingosine",
+      "name": "Caprooyl sphingosine",
+      "otherNames": [],
+      "type": "support",
+      "note": "Used to condition skin.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "COSMILE Europe ingredient database",
+          "url": "https://cosmileeurope.eu/inci/detail/2565/caprooyl-sphingosine/"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "behenic-acid",
+      "name": "Behenic acid",
+      "otherNames": [],
+      "type": "support",
+      "note": "Helps the oil and water in a product stay mixed.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "COSMILE Europe ingredient database",
+          "url": "https://cosmileeurope.eu/inci/detail/1525/behenic-acid/"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "ppg-15-stearyl-ether",
+      "name": "PPG-15 stearyl ether",
+      "otherNames": [],
+      "type": "support",
+      "note": "Softens and smooths skin.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "COSMILE Europe ingredient database",
+          "url": "https://cosmileeurope.eu/inci/detail/12887/ppg-15-stearyl-ether/"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "hydroxypropyl-cyclodextrin",
+      "name": "Hydroxypropyl cyclodextrin",
+      "otherNames": [],
+      "type": "support",
+      "note": "Used to condition skin.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "COSMILE Europe ingredient database",
+          "url": "https://cosmileeurope.eu/inci/detail/7159/hydroxypropyl-cyclodextrin/"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "hydrochloric-acid",
+      "name": "Hydrochloric acid",
+      "otherNames": [],
+      "type": "support",
+      "note": "Used in tiny amounts to set how acidic the product is.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "COSMILE Europe ingredient database",
+          "url": "https://cosmileeurope.eu/inci/detail/6563/hydrochloric-acid/"
         }
       ],
       "lastChecked": null,
