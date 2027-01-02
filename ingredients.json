@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": 4,
+  "version": 5,
   "updated": "2027-01-02",
   "changes": [
     {
@@ -658,6 +658,17 @@
         "ceramides"
       ],
       "summary": "Added plain explanations for 8 more ingredients, and one more ceramide."
+    },
+    {
+      "version": 5,
+      "date": "2027-01-02",
+      "ids": [
+        "capryloyl-salicylic-acid",
+        "coconut-acid",
+        "cymbopogon-citratus-extract",
+        "ammonium-polyacryloyldimethyl-taurate"
+      ],
+      "summary": "Added plain explanations for 3 more ingredients, and one more spelling."
     }
   ],
   "ingredients": [
@@ -3007,7 +3018,9 @@
     {
       "id": "ammonium-polyacryloyldimethyl-taurate",
       "name": "Ammonium polyacryloyldimethyl taurate",
-      "otherNames": [],
+      "otherNames": [
+        "Ammonium polyacryldimethyl taurate"
+      ],
       "type": "support",
       "note": "Makes the product thicker, so it does not separate.",
       "details": "",
@@ -12887,6 +12900,62 @@
         {
           "title": "COSMILE Europe ingredient database",
           "url": "https://cosmileeurope.eu/inci/detail/6563/hydrochloric-acid/"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "capryloyl-salicylic-acid",
+      "name": "Capryloyl salicylic acid",
+      "otherNames": [
+        "Lipohydroxy acid",
+        "LHA"
+      ],
+      "type": "support",
+      "note": "Used to condition skin. Some makers also use it to loosen dead skin.",
+      "details": "It is made from salicylic acid.",
+      "terms": [],
+      "sources": [
+        {
+          "title": "COSMILE Europe ingredient database",
+          "url": "https://cosmileeurope.eu/inci/detail/2603/capryloyl-salicylic-acid/"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "coconut-acid",
+      "name": "Coconut acid",
+      "otherNames": [],
+      "type": "support",
+      "note": "Helps clean skin and keeps oil and water mixed.",
+      "details": "Fatty acids from coconut oil.",
+      "terms": [],
+      "sources": [
+        {
+          "title": "COSMILE Europe ingredient database",
+          "url": "https://cosmileeurope.eu/inci/detail/3665/coconut-acid/"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "cymbopogon-citratus-extract",
+      "name": "Lemongrass extract",
+      "otherNames": [
+        "Cymbopogon citratus extract"
+      ],
+      "type": "support",
+      "note": "A plant extract used to condition skin.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "COSMILE Europe ingredient database",
+          "url": "https://cosmileeurope.eu/inci/detail/4058/cymbopogon-citratus-extract/"
         }
       ],
       "lastChecked": null,
