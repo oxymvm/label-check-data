@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "version": 5,
+  "version": 6,
   "updated": "2027-01-02",
   "changes": [
     {
@@ -669,6 +669,15 @@
         "ammonium-polyacryloyldimethyl-taurate"
       ],
       "summary": "Added plain explanations for 3 more ingredients, and one more spelling."
+    },
+    {
+      "version": 6,
+      "date": "2027-01-02",
+      "ids": [
+        "essential-oils",
+        "aloe"
+      ],
+      "summary": "Added one more lemongrass oil and one more aloe name."
     }
   ],
   "ingredients": [
@@ -1540,7 +1549,8 @@
         "Pelargonium Graveolens Flower Oil",
         "Lavandula Hybrida Oil",
         "Citrus Paradisi Peel Oil",
-        "Mentha Viridis Leaf Oil"
+        "Mentha Viridis Leaf Oil",
+        "Cymbopogon Flexuosus Oil"
       ],
       "type": "allergen",
       "note": "Strongly scented plant oils that can bother sensitive skin or cause allergies in some people.",
@@ -1555,7 +1565,12 @@
           "definition": "Burning, stinging, dryness, or redness where a product touched the skin."
         }
       ],
-      "sources": [],
+      "sources": [
+        {
+          "title": "COSMILE Europe ingredient database",
+          "url": "https://cosmileeurope.eu/inci/detail/4063/cymbopogon-flexuosus-oil/"
+        }
+      ],
       "lastChecked": null,
       "status": "needs_review"
     },
@@ -8882,7 +8897,8 @@
         "Aloe vera leaf juice",
         "Aloe Barbadensis (Aloe Vera) Leaf Water",
         "Aloe barbadensis gel",
-        "Aloe vera gel"
+        "Aloe vera gel",
+        "Aloe barbadensis extract"
       ],
       "type": "support",
       "note": "From the aloe plant. Used to soften and soothe skin.",
