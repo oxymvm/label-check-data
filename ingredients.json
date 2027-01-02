@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "version": 2,
-  "updated": "2027-01-01",
+  "version": 3,
+  "updated": "2027-01-02",
   "changes": [
     {
       "version": 1,
@@ -460,6 +460,188 @@
         "hydrolyzed-wheat-protein"
       ],
       "summary": "Added plain explanations for 439 common ingredients."
+    },
+    {
+      "version": 3,
+      "date": "2027-01-02",
+      "ids": [
+        "octyldodecyl-neopentanoate",
+        "tribehenin",
+        "c13-14-isoparaffin",
+        "diethylhexyl-2-6-naphthalate",
+        "stearoxytrimethylsilane",
+        "c12-15-alkyl-lactate",
+        "tridecyl-salicylate",
+        "isodecyl-neopentanoate",
+        "ethylhexyl-isononanoate",
+        "diisopropyl-sebacate",
+        "neopentyl-glycol-diethylhexanoate",
+        "isopropyl-isostearate",
+        "butylene-glycol-dicaprylate-dicaprate",
+        "myristyl-myristate",
+        "coconut-alkanes",
+        "cetyl-lactate",
+        "lauryl-lactate",
+        "triheptanoin",
+        "pentaerythrityl-tetraisostearate",
+        "shea-butter-ethyl-esters",
+        "octyldodecyl-oleate",
+        "dibutyl-adipate",
+        "behenyl-behenate",
+        "ethylhexyl-olivate",
+        "glyceryl-laurate",
+        "sodium-stearoyl-lactylate",
+        "peg-8-laurate",
+        "lauryl-peg-8-dimethicone",
+        "dicetyl-phosphate",
+        "polyglyceryl-3-distearate",
+        "ppg-5-ceteth-20",
+        "peg-ppg-18-18-dimethicone",
+        "peg-9-polydimethylsiloxyethyl-dimethicone",
+        "trideceth-10",
+        "lauryl-peg-9-polydimethylsiloxyethyl-dimethicone",
+        "ceteth-10-phosphate",
+        "dimethicone-polyglycerin-3-crosspolymer",
+        "steareth-100",
+        "isoceteth-20",
+        "ppg-2-hydroxyethyl-cocamide",
+        "peg-80-sorbitan-laurate",
+        "polyglyceryl-3-methylglucose-distearate",
+        "peg-60-hydrogenated-castor-oil",
+        "oleth-10",
+        "polyglyceryl-2-triisostearate",
+        "sorbitan-laurate",
+        "poloxamer-182",
+        "poloxamer-124",
+        "lauryl-alcohol",
+        "poly-c10-30-alkyl-acrylate",
+        "methyl-dihydroabietate",
+        "vinyl-dimethicone-methicone-silsesquioxane-crosspolymer",
+        "magnesium-chloride",
+        "sodium-acrylate-sodium-acryloyldimethyl-taurate-copolymer",
+        "sodium-acryloyldimethyltaurate-vp-crosspolymer",
+        "stearamide-amp",
+        "cocamide-mipa",
+        "potassium-chloride",
+        "dextrin",
+        "stearalkonium-hectorite",
+        "calcium-chloride",
+        "quaternium-90-bentonite",
+        "agar",
+        "acrylamide-sodium-acryloyldimethyltaurate-copolymer",
+        "tea-dodecylbenzenesulfonate",
+        "sodium-isethionate",
+        "sodium-lauroamphoacetate",
+        "sodium-methyl-lauroyl-taurate",
+        "sodium-c12-13-pareth-sulfate",
+        "sodium-lauryl-sulfoacetate",
+        "lauryl-hydroxysultaine",
+        "docusate-sodium",
+        "cocamidopropyl-pg-dimonium-chloride-phosphate",
+        "linoleamidopropyl-pg-dimonium-chloride-phosphate",
+        "peg-12-dimethicone",
+        "ppg-26-buteth-26",
+        "trisiloxane",
+        "methyl-trimethicone",
+        "simethicone",
+        "hydrogen-dimethicone",
+        "capryloyl-glycerin-sebacic-acid-copolymer",
+        "va-butyl-maleate-isobornyl-acrylate-copolymer",
+        "vp-va-copolymer",
+        "pullulan",
+        "polyvinyl-alcohol",
+        "triethoxycaprylylsilane",
+        "ethoxydiglycol",
+        "dimethyl-isosorbide",
+        "c9-12-alkane",
+        "c13-15-alkane",
+        "isopentyldiol",
+        "peg-4",
+        "triethylene-glycol",
+        "potassium-phosphate",
+        "dipotassium-phosphate",
+        "malic-acid",
+        "tartaric-acid",
+        "pca",
+        "erythritol",
+        "polyglycerin-3",
+        "sodium-acetylated-hyaluronate",
+        "xylitylglucoside",
+        "peg-45m",
+        "mannitol",
+        "perlite",
+        "magnesium-myristate",
+        "diatomaceous-earth",
+        "illite",
+        "montmorillonite",
+        "calcium-sodium-borosilicate",
+        "calcium-aluminum-borosilicate",
+        "caramel",
+        "polyaminopropyl-biguanide",
+        "chlorhexidine-digluconate",
+        "diethylhexyl-syringylidenemalonate",
+        "benzophenone-4",
+        "benzotriazolyl-dodecyl-p-cresol",
+        "ethyl-ferulate",
+        "ubiquinone",
+        "coconut-fruit-extract",
+        "carrot-root-extract",
+        "turmeric-root-extract",
+        "guava-fruit-extract",
+        "vanilla-fruit-extract",
+        "feverfew-extract",
+        "passion-fruit-extract",
+        "ginkgo-leaf-extract",
+        "neem-flower-extract",
+        "neem-leaf-extract",
+        "avocado-fruit-extract",
+        "glycyrrhiza-inflata-root-extract",
+        "tea-oil-camellia-leaf-extract",
+        "acai-fruit-extract",
+        "carrot-seed-oil",
+        "raspberry-seed-oil",
+        "apricot-kernel-oil",
+        "camellia-seed-oil",
+        "evening-primrose-oil",
+        "rapeseed-oil",
+        "hydrolyzed-silk",
+        "hydrolyzed-vegetable-protein",
+        "beta-carotene",
+        "lactobacillus",
+        "3-o-ethyl-ascorbic-acid",
+        "biosaccharide-gum-1",
+        "inulin",
+        "sodium-levulinate",
+        "levulinic-acid",
+        "pantolactone",
+        "carnosine",
+        "asiaticoside",
+        "madecassic-acid",
+        "asiatic-acid",
+        "copper-gluconate",
+        "zinc-gluconate",
+        "palmitoyl-tripeptide-5",
+        "palmitoyl-pentapeptide-4",
+        "glycyrrhetinic-acid",
+        "bakuchiol",
+        "honey",
+        "butylphenyl-methylpropional",
+        "benzaldehyde",
+        "menthyl-lactate",
+        "orange-peel-extract",
+        "lemon-fruit-extract",
+        "hydrocolloid",
+        "willow-bark-extract",
+        "carbomer",
+        "disodium-edta",
+        "water",
+        "tocopheryl-acetate",
+        "chamomile-extract",
+        "kaolin",
+        "denatured-alcohol",
+        "red-40"
+      ],
+      "summary": "Added plain explanations for 167 more ingredients, with pimple patches and willow bark."
     }
   ],
   "ingredients": [
@@ -1369,7 +1551,8 @@
         "SD alcohol 23-A",
         "Alcohol",
         "Ethanol",
-        "Ethyl alcohol"
+        "Ethyl alcohol",
+        "Alcohol denatured"
       ],
       "type": "allergen",
       "note": "A fast-drying alcohol that can sting or dry out sensitive skin.",
@@ -1756,7 +1939,10 @@
         "Eau",
         "Purified water",
         "Deionized water",
-        "Distilled water"
+        "Distilled water",
+        "Water/Aqua/Eau",
+        "Aqua/Water/Eau",
+        "Water\\Aqua\\Eau"
       ],
       "type": "support",
       "note": "The base of most products.",
@@ -2252,7 +2438,9 @@
     {
       "id": "disodium-edta",
       "name": "Disodium EDTA",
-      "otherNames": [],
+      "otherNames": [
+        "Edetate disodium"
+      ],
       "type": "support",
       "note": "Helps the product stay stable in hard water.",
       "details": "It holds on to bits of metal that could spoil the mix.",
@@ -2609,7 +2797,13 @@
     {
       "id": "carbomer",
       "name": "Carbomer",
-      "otherNames": [],
+      "otherNames": [
+        "Carbomer homopolymer type C",
+        "Carbomer homopolymer type B",
+        "Carbomer 940",
+        "Carbomer 980",
+        "Carbomer 934"
+      ],
       "type": "support",
       "note": "Makes the product thicker, so it does not separate.",
       "details": "",
@@ -5956,7 +6150,8 @@
       "otherNames": [
         "Vitamin E acetate",
         "DL-alpha tocopheryl acetate",
-        "Alpha-tocopheryl acetate"
+        "Alpha-tocopheryl acetate",
+        "Tocopherol acetate"
       ],
       "type": "support",
       "note": "A form of vitamin E that helps keep oils in the product from going bad.",
@@ -7663,7 +7858,8 @@
       "otherNames": [
         "CI 16035",
         "FD&C Red No. 40",
-        "Red 40 Lake"
+        "Red 40 Lake",
+        "Red 40 (CI 16035)"
       ],
       "type": "support",
       "note": "Adds color or shine. It does not treat skin.",
@@ -7965,7 +8161,8 @@
       "id": "kaolin",
       "name": "Kaolin",
       "otherNames": [
-        "China clay"
+        "China clay",
+        "Kaolin clay"
       ],
       "type": "support",
       "note": "A powder that soaks up oil or makes the product feel silky.",
@@ -8728,7 +8925,9 @@
       "otherNames": [
         "Chamomilla Recutita Flower Extract",
         "Chamomilla Recutita (Matricaria) Extract",
-        "Matricaria flower extract"
+        "Matricaria flower extract",
+        "Anthemis nobilis flower extract",
+        "Chamomilla recutita (matricaria) flower extract"
       ],
       "type": "support",
       "note": "A plant extract used to condition skin.",
@@ -9626,6 +9825,2915 @@
         {
           "title": "COSMILE Europe ingredient database",
           "url": "https://cosmileeurope.eu/inci/detail/7030/hydrolyzed-wheat-protein/"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "octyldodecyl-neopentanoate",
+      "name": "Octyldodecyl neopentanoate",
+      "otherNames": [],
+      "type": "support",
+      "note": "Softens skin and makes the product spread easily.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/35629"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "tribehenin",
+      "name": "Tribehenin",
+      "otherNames": [],
+      "type": "support",
+      "note": "Softens skin and makes the product spread easily.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/38647"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "c13-14-isoparaffin",
+      "name": "C13-14 isoparaffin",
+      "otherNames": [],
+      "type": "support",
+      "note": "Softens skin and makes the product spread easily.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/32236"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "diethylhexyl-2-6-naphthalate",
+      "name": "Diethylhexyl 2,6-naphthalate",
+      "otherNames": [],
+      "type": "support",
+      "note": "Softens skin and makes the product spread easily.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/55845"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "stearoxytrimethylsilane",
+      "name": "Stearoxytrimethylsilane",
+      "otherNames": [],
+      "type": "support",
+      "note": "Softens skin and makes the product spread easily.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/38305"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "c12-15-alkyl-lactate",
+      "name": "C12-15 alkyl lactate",
+      "otherNames": [],
+      "type": "support",
+      "note": "Softens skin and makes the product spread easily.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/74637"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "tridecyl-salicylate",
+      "name": "Tridecyl salicylate",
+      "otherNames": [],
+      "type": "support",
+      "note": "Softens skin and makes the product spread easily.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/38696"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "isodecyl-neopentanoate",
+      "name": "Isodecyl neopentanoate",
+      "otherNames": [],
+      "type": "support",
+      "note": "Softens skin and makes the product spread easily.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/34642"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "ethylhexyl-isononanoate",
+      "name": "Ethylhexyl isononanoate",
+      "otherNames": [],
+      "type": "support",
+      "note": "Softens skin and makes the product spread easily.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/33881"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "diisopropyl-sebacate",
+      "name": "Diisopropyl sebacate",
+      "otherNames": [],
+      "type": "support",
+      "note": "Softens skin and makes the product spread easily.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/75613"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "neopentyl-glycol-diethylhexanoate",
+      "name": "Neopentyl glycol diethylhexanoate",
+      "otherNames": [],
+      "type": "support",
+      "note": "Softens skin and makes the product spread easily.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/77340"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "isopropyl-isostearate",
+      "name": "Isopropyl isostearate",
+      "otherNames": [],
+      "type": "support",
+      "note": "Softens skin and makes the product spread easily.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/34693"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "butylene-glycol-dicaprylate-dicaprate",
+      "name": "Butylene glycol dicaprylate/dicaprate",
+      "otherNames": [],
+      "type": "support",
+      "note": "Softens skin and makes the product spread easily.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/74757"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "myristyl-myristate",
+      "name": "Myristyl myristate",
+      "otherNames": [],
+      "type": "support",
+      "note": "Softens skin and makes the product spread easily.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/35459"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "coconut-alkanes",
+      "name": "Coconut alkanes",
+      "otherNames": [],
+      "type": "support",
+      "note": "Softens skin and makes the product spread easily.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/86954"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "cetyl-lactate",
+      "name": "Cetyl lactate",
+      "otherNames": [],
+      "type": "support",
+      "note": "Softens skin and makes the product spread easily.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/74961"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "lauryl-lactate",
+      "name": "Lauryl lactate",
+      "otherNames": [],
+      "type": "support",
+      "note": "Softens skin and makes the product spread easily.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/77074"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "triheptanoin",
+      "name": "Triheptanoin",
+      "otherNames": [],
+      "type": "support",
+      "note": "Softens skin and makes the product spread easily.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/80359"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "pentaerythrityl-tetraisostearate",
+      "name": "Pentaerythrityl tetraisostearate",
+      "otherNames": [],
+      "type": "support",
+      "note": "Softens skin and makes the product spread easily.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/36473"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "shea-butter-ethyl-esters",
+      "name": "Shea butter ethyl esters",
+      "otherNames": [],
+      "type": "support",
+      "note": "Softens skin and makes the product spread easily.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/91365"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "octyldodecyl-oleate",
+      "name": "Octyldodecyl oleate",
+      "otherNames": [],
+      "type": "support",
+      "note": "Softens skin and makes the product spread easily.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/77792"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "dibutyl-adipate",
+      "name": "Dibutyl adipate",
+      "otherNames": [],
+      "type": "support",
+      "note": "Softens skin and makes the product spread easily.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/75650"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "behenyl-behenate",
+      "name": "Behenyl behenate",
+      "otherNames": [],
+      "type": "support",
+      "note": "Softens skin and makes the product spread easily.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/74591"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "ethylhexyl-olivate",
+      "name": "Ethylhexyl olivate",
+      "otherNames": [],
+      "type": "support",
+      "note": "Softens skin and makes the product spread easily.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/56020"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "glyceryl-laurate",
+      "name": "Glyceryl laurate",
+      "otherNames": [],
+      "type": "support",
+      "note": "Softens skin and makes the product spread easily.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/76230"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "sodium-stearoyl-lactylate",
+      "name": "Sodium stearoyl lactylate",
+      "otherNames": [],
+      "type": "support",
+      "note": "Helps the oil and water in a product stay mixed.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/80101"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "peg-8-laurate",
+      "name": "PEG-8 laurate",
+      "otherNames": [],
+      "type": "support",
+      "note": "Helps the oil and water in a product stay mixed.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/77387"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "lauryl-peg-8-dimethicone",
+      "name": "Lauryl PEG-8 dimethicone",
+      "otherNames": [],
+      "type": "support",
+      "note": "Helps the oil and water in a product stay mixed.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/57050"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "dicetyl-phosphate",
+      "name": "Dicetyl phosphate",
+      "otherNames": [],
+      "type": "support",
+      "note": "Helps the oil and water in a product stay mixed.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/75677"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "polyglyceryl-3-distearate",
+      "name": "Polyglyceryl-3 distearate",
+      "otherNames": [],
+      "type": "support",
+      "note": "Helps the oil and water in a product stay mixed.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/78893"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "ppg-5-ceteth-20",
+      "name": "PPG-5-ceteth-20",
+      "otherNames": [],
+      "type": "support",
+      "note": "Helps the oil and water in a product stay mixed.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/78589"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "peg-ppg-18-18-dimethicone",
+      "name": "PEG/PPG-18/18 dimethicone",
+      "otherNames": [],
+      "type": "support",
+      "note": "Helps the oil and water in a product stay mixed.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/57121"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "peg-9-polydimethylsiloxyethyl-dimethicone",
+      "name": "PEG-9 polydimethylsiloxyethyl dimethicone",
+      "otherNames": [],
+      "type": "support",
+      "note": "Helps the oil and water in a product stay mixed.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/57454"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "trideceth-10",
+      "name": "Trideceth-10",
+      "otherNames": [],
+      "type": "support",
+      "note": "Helps the oil and water in a product stay mixed.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/80313"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "lauryl-peg-9-polydimethylsiloxyethyl-dimethicone",
+      "name": "Lauryl PEG-9 polydimethylsiloxyethyl dimethicone",
+      "otherNames": [],
+      "type": "support",
+      "note": "Helps the oil and water in a product stay mixed.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/57051"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "ceteth-10-phosphate",
+      "name": "Ceteth-10 phosphate",
+      "otherNames": [],
+      "type": "support",
+      "note": "Helps the oil and water in a product stay mixed.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/32562"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "dimethicone-polyglycerin-3-crosspolymer",
+      "name": "Dimethicone/polyglycerin-3 crosspolymer",
+      "otherNames": [],
+      "type": "support",
+      "note": "Helps the oil and water in a product stay mixed.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/55787"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "steareth-100",
+      "name": "Steareth-100",
+      "otherNames": [],
+      "type": "support",
+      "note": "Helps the oil and water in a product stay mixed.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/78984"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "isoceteth-20",
+      "name": "Isoceteth-20",
+      "otherNames": [],
+      "type": "support",
+      "note": "Helps the oil and water in a product stay mixed.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/76731"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "ppg-2-hydroxyethyl-cocamide",
+      "name": "PPG-2 hydroxyethyl cocamide",
+      "otherNames": [],
+      "type": "support",
+      "note": "Helps the oil and water in a product stay mixed.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/59511"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "peg-80-sorbitan-laurate",
+      "name": "PEG-80 sorbitan laurate",
+      "otherNames": [],
+      "type": "support",
+      "note": "Helps the oil and water in a product stay mixed.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/77482"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "polyglyceryl-3-methylglucose-distearate",
+      "name": "Polyglyceryl-3 methylglucose distearate",
+      "otherNames": [],
+      "type": "support",
+      "note": "Helps the oil and water in a product stay mixed.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/78897"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "peg-60-hydrogenated-castor-oil",
+      "name": "PEG-60 hydrogenated castor oil",
+      "otherNames": [],
+      "type": "support",
+      "note": "Helps the oil and water in a product stay mixed.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/77219"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "oleth-10",
+      "name": "Oleth-10",
+      "otherNames": [],
+      "type": "support",
+      "note": "Helps the oil and water in a product stay mixed.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/77915"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "polyglyceryl-2-triisostearate",
+      "name": "Polyglyceryl-2 triisostearate",
+      "otherNames": [],
+      "type": "support",
+      "note": "Helps the oil and water in a product stay mixed.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/78790"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "sorbitan-laurate",
+      "name": "Sorbitan laurate",
+      "otherNames": [],
+      "type": "support",
+      "note": "Helps the oil and water in a product stay mixed.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/38180"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "poloxamer-182",
+      "name": "Poloxamer 182",
+      "otherNames": [],
+      "type": "support",
+      "note": "Helps the oil and water in a product stay mixed.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/80130"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "poloxamer-124",
+      "name": "Poloxamer 124",
+      "otherNames": [],
+      "type": "support",
+      "note": "Helps the oil and water in a product stay mixed.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/80128"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "lauryl-alcohol",
+      "name": "Lauryl alcohol",
+      "otherNames": [],
+      "type": "support",
+      "note": "Helps the oil and water in a product stay mixed.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/77060"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "poly-c10-30-alkyl-acrylate",
+      "name": "Poly C10-30 alkyl acrylate",
+      "otherNames": [],
+      "type": "support",
+      "note": "Makes the product thicker, so it does not separate.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/58229"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "methyl-dihydroabietate",
+      "name": "Methyl dihydroabietate",
+      "otherNames": [],
+      "type": "support",
+      "note": "Makes the product thicker, so it does not separate.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/35287"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "vinyl-dimethicone-methicone-silsesquioxane-crosspolymer",
+      "name": "Vinyl dimethicone/methicone silsesquioxane crosspolymer",
+      "otherNames": [],
+      "type": "support",
+      "note": "Makes the product thicker, so it does not separate.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/60095"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "magnesium-chloride",
+      "name": "Magnesium chloride",
+      "otherNames": [],
+      "type": "support",
+      "note": "Makes the product thicker, so it does not separate.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/35088"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "sodium-acrylate-sodium-acryloyldimethyl-taurate-copolymer",
+      "name": "Sodium acrylate/sodium acryloyldimethyl taurate copolymer",
+      "otherNames": [],
+      "type": "support",
+      "note": "Makes the product thicker, so it does not separate.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/85127"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "sodium-acryloyldimethyltaurate-vp-crosspolymer",
+      "name": "Sodium acryloyldimethyltaurate/VP crosspolymer",
+      "otherNames": [],
+      "type": "support",
+      "note": "Makes the product thicker, so it does not separate.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/87404"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "stearamide-amp",
+      "name": "Stearamide AMP",
+      "otherNames": [],
+      "type": "support",
+      "note": "Makes the product thicker, so it does not separate.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/38241"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "cocamide-mipa",
+      "name": "Cocamide MIPA",
+      "otherNames": [],
+      "type": "support",
+      "note": "Makes the product thicker, so it does not separate.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/32920"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "potassium-chloride",
+      "name": "Potassium chloride",
+      "otherNames": [],
+      "type": "support",
+      "note": "Makes the product thicker, so it does not separate.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/36948"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "dextrin",
+      "name": "Dextrin",
+      "otherNames": [],
+      "type": "support",
+      "note": "Makes the product thicker, so it does not separate.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/75529"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "stearalkonium-hectorite",
+      "name": "Stearalkonium hectorite",
+      "otherNames": [],
+      "type": "support",
+      "note": "Makes the product thicker, so it does not separate.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/38239"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "calcium-chloride",
+      "name": "Calcium chloride",
+      "otherNames": [],
+      "type": "support",
+      "note": "Makes the product thicker, so it does not separate.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/32318"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "quaternium-90-bentonite",
+      "name": "Quaternium-90 bentonite",
+      "otherNames": [],
+      "type": "support",
+      "note": "Makes the product thicker, so it does not separate.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/58941"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "agar",
+      "name": "Agar",
+      "otherNames": [],
+      "type": "support",
+      "note": "Makes the product thicker, so it does not separate.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/31385"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "acrylamide-sodium-acryloyldimethyltaurate-copolymer",
+      "name": "Acrylamide/sodium acryloyldimethyltaurate copolymer",
+      "otherNames": [],
+      "type": "support",
+      "note": "Makes the product thicker, so it does not separate.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/54260"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "tea-dodecylbenzenesulfonate",
+      "name": "TEA-dodecylbenzenesulfonate",
+      "otherNames": [],
+      "type": "support",
+      "note": "A cleaner. It lifts off oil and dirt.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/80634"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "sodium-isethionate",
+      "name": "Sodium isethionate",
+      "otherNames": [],
+      "type": "support",
+      "note": "A cleaner. It lifts off oil and dirt.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/37896"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "sodium-lauroamphoacetate",
+      "name": "Sodium lauroamphoacetate",
+      "otherNames": [],
+      "type": "support",
+      "note": "A cleaner. It lifts off oil and dirt.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/79678"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "sodium-methyl-lauroyl-taurate",
+      "name": "Sodium methyl lauroyl taurate",
+      "otherNames": [],
+      "type": "support",
+      "note": "A cleaner. It lifts off oil and dirt.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/37962"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "sodium-c12-13-pareth-sulfate",
+      "name": "Sodium C12-13 pareth sulfate",
+      "otherNames": [],
+      "type": "support",
+      "note": "A cleaner. It lifts off oil and dirt.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/79150"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "sodium-lauryl-sulfoacetate",
+      "name": "Sodium lauryl sulfoacetate",
+      "otherNames": [],
+      "type": "support",
+      "note": "A cleaner. It lifts off oil and dirt.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/37947"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "lauryl-hydroxysultaine",
+      "name": "Lauryl hydroxysultaine",
+      "otherNames": [],
+      "type": "support",
+      "note": "A cleaner. It lifts off oil and dirt.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/34961"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "docusate-sodium",
+      "name": "Docusate sodium",
+      "otherNames": [
+        "Diethylhexyl sodium sulfosuccinate",
+        "Dioctyl sodium sulfosuccinate"
+      ],
+      "type": "support",
+      "note": "A cleaner. It lifts off oil and dirt.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/75723"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "cocamidopropyl-pg-dimonium-chloride-phosphate",
+      "name": "Cocamidopropyl PG-dimonium chloride phosphate",
+      "otherNames": [],
+      "type": "support",
+      "note": "Smooths skin or hair.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/32936"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "linoleamidopropyl-pg-dimonium-chloride-phosphate",
+      "name": "Linoleamidopropyl PG-dimonium chloride phosphate",
+      "otherNames": [],
+      "type": "support",
+      "note": "Smooths skin or hair.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/35027"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "peg-12-dimethicone",
+      "name": "PEG-12 dimethicone",
+      "otherNames": [],
+      "type": "support",
+      "note": "Smooths skin or hair.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/57431"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "ppg-26-buteth-26",
+      "name": "PPG-26-buteth-26",
+      "otherNames": [],
+      "type": "support",
+      "note": "Smooths skin or hair.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/80039"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "trisiloxane",
+      "name": "Trisiloxane",
+      "otherNames": [],
+      "type": "support",
+      "note": "A silicone. It gives skin a smooth, slippery layer.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/59885"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "methyl-trimethicone",
+      "name": "Methyl trimethicone",
+      "otherNames": [],
+      "type": "support",
+      "note": "A silicone. It gives skin a smooth, slippery layer.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/58116"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "simethicone",
+      "name": "Simethicone",
+      "otherNames": [],
+      "type": "support",
+      "note": "A silicone. It gives skin a smooth, slippery layer.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/78955"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "hydrogen-dimethicone",
+      "name": "Hydrogen dimethicone",
+      "otherNames": [],
+      "type": "support",
+      "note": "Forms a thin layer that helps the product stay on.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/82242"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "capryloyl-glycerin-sebacic-acid-copolymer",
+      "name": "Capryloyl glycerin/sebacic acid copolymer",
+      "otherNames": [],
+      "type": "support",
+      "note": "Forms a thin layer that helps the product stay on.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/87273"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "va-butyl-maleate-isobornyl-acrylate-copolymer",
+      "name": "VA/butyl maleate/isobornyl acrylate copolymer",
+      "otherNames": [],
+      "type": "support",
+      "note": "Forms a thin layer that helps the product stay on.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/80543"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "vp-va-copolymer",
+      "name": "VP/VA copolymer",
+      "otherNames": [],
+      "type": "support",
+      "note": "Forms a thin layer that helps the product stay on.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/60160"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "pullulan",
+      "name": "Pullulan",
+      "otherNames": [],
+      "type": "support",
+      "note": "Forms a thin layer that helps the product stay on.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/58766"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "polyvinyl-alcohol",
+      "name": "Polyvinyl alcohol",
+      "otherNames": [],
+      "type": "support",
+      "note": "Forms a thin layer that helps the product stay on.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/79330"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "triethoxycaprylylsilane",
+      "name": "Triethoxycaprylylsilane",
+      "otherNames": [],
+      "type": "support",
+      "note": "Helps other ingredients mix or dissolve.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/59822"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "ethoxydiglycol",
+      "name": "Ethoxydiglycol",
+      "otherNames": [],
+      "type": "support",
+      "note": "Helps other ingredients mix or dissolve.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/33802"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "dimethyl-isosorbide",
+      "name": "Dimethyl isosorbide",
+      "otherNames": [],
+      "type": "support",
+      "note": "Helps other ingredients mix or dissolve.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/75870"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "c9-12-alkane",
+      "name": "C9-12 alkane",
+      "otherNames": [],
+      "type": "support",
+      "note": "Helps other ingredients mix or dissolve.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/55157"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "c13-15-alkane",
+      "name": "C13-15 alkane",
+      "otherNames": [],
+      "type": "support",
+      "note": "Helps other ingredients mix or dissolve.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/54884"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "isopentyldiol",
+      "name": "Isopentyldiol",
+      "otherNames": [],
+      "type": "support",
+      "note": "Helps other ingredients mix or dissolve.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/76787"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "peg-4",
+      "name": "PEG-4",
+      "otherNames": [],
+      "type": "support",
+      "note": "Helps other ingredients mix or dissolve.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/78322"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "triethylene-glycol",
+      "name": "Triethylene glycol",
+      "otherNames": [],
+      "type": "support",
+      "note": "Helps other ingredients mix or dissolve.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/80352"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "potassium-phosphate",
+      "name": "Potassium phosphate",
+      "otherNames": [],
+      "type": "support",
+      "note": "Sets how acidic the product is.",
+      "details": "It is used in small amounts to balance the mix.",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/79722"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "dipotassium-phosphate",
+      "name": "Dipotassium phosphate",
+      "otherNames": [],
+      "type": "support",
+      "note": "Sets how acidic the product is.",
+      "details": "It is used in small amounts to balance the mix.",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/75739"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "malic-acid",
+      "name": "Malic acid",
+      "otherNames": [],
+      "type": "support",
+      "note": "Sets how acidic the product is.",
+      "details": "It is used in small amounts to balance the mix.",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/35136"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "tartaric-acid",
+      "name": "Tartaric acid",
+      "otherNames": [],
+      "type": "support",
+      "note": "Sets how acidic the product is.",
+      "details": "It is used in small amounts to balance the mix.",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/38476"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "pca",
+      "name": "PCA",
+      "otherNames": [],
+      "type": "support",
+      "note": "Draws water into skin.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/77186"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "erythritol",
+      "name": "Erythritol",
+      "otherNames": [],
+      "type": "support",
+      "note": "Draws water into skin.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/33792"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "polyglycerin-3",
+      "name": "Polyglycerin-3",
+      "otherNames": [],
+      "type": "support",
+      "note": "Draws water into skin.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/36714"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "sodium-acetylated-hyaluronate",
+      "name": "Sodium acetylated hyaluronate",
+      "otherNames": [],
+      "type": "support",
+      "note": "Draws water into skin.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/58706"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "xylitylglucoside",
+      "name": "Xylitylglucoside",
+      "otherNames": [],
+      "type": "support",
+      "note": "Draws water into skin.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/60201"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "peg-45m",
+      "name": "PEG-45M",
+      "otherNames": [],
+      "type": "support",
+      "note": "Draws water into skin.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/76914"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "mannitol",
+      "name": "Mannitol",
+      "otherNames": [],
+      "type": "support",
+      "note": "Draws water into skin.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/35167"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "perlite",
+      "name": "Perlite",
+      "otherNames": [],
+      "type": "support",
+      "note": "A powder that soaks up oil or makes the product feel silky.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/59093"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "magnesium-myristate",
+      "name": "Magnesium myristate",
+      "otherNames": [],
+      "type": "support",
+      "note": "A powder that soaks up oil or makes the product feel silky.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/35107"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "diatomaceous-earth",
+      "name": "Diatomaceous earth",
+      "otherNames": [
+        "Solum diatomeae"
+      ],
+      "type": "support",
+      "note": "A powder that soaks up oil or makes the product feel silky.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/38146"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "illite",
+      "name": "Illite",
+      "otherNames": [],
+      "type": "support",
+      "note": "A powder that soaks up oil or makes the product feel silky.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/56705"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "montmorillonite",
+      "name": "Montmorillonite",
+      "otherNames": [],
+      "type": "support",
+      "note": "A powder that soaks up oil or makes the product feel silky.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/35396"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "calcium-sodium-borosilicate",
+      "name": "Calcium sodium borosilicate",
+      "otherNames": [],
+      "type": "support",
+      "note": "Adds color or shine. It does not treat skin.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/55187"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "calcium-aluminum-borosilicate",
+      "name": "Calcium aluminum borosilicate",
+      "otherNames": [],
+      "type": "support",
+      "note": "Adds color or shine. It does not treat skin.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/55174"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "caramel",
+      "name": "Caramel",
+      "otherNames": [],
+      "type": "support",
+      "note": "Adds color or shine. It does not treat skin.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/32434"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "polyaminopropyl-biguanide",
+      "name": "Polyaminopropyl biguanide",
+      "otherNames": [],
+      "type": "support",
+      "note": "A preservative. It keeps germs from growing in the product.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/36692"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "chlorhexidine-digluconate",
+      "name": "Chlorhexidine digluconate",
+      "otherNames": [],
+      "type": "support",
+      "note": "A preservative. It keeps germs from growing in the product.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/32659"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "diethylhexyl-syringylidenemalonate",
+      "name": "Diethylhexyl syringylidenemalonate",
+      "otherNames": [],
+      "type": "support",
+      "note": "Helps protect the product from light.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/55849"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "benzophenone-4",
+      "name": "Benzophenone-4",
+      "otherNames": [],
+      "type": "support",
+      "note": "Helps protect the product from light.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/32143"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "benzotriazolyl-dodecyl-p-cresol",
+      "name": "Benzotriazolyl dodecyl p-cresol",
+      "otherNames": [],
+      "type": "support",
+      "note": "Helps protect the product from light.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/54653"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "ethyl-ferulate",
+      "name": "Ethyl ferulate",
+      "otherNames": [],
+      "type": "support",
+      "note": "Helps keep the product from going bad in air.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/56000"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "ubiquinone",
+      "name": "Ubiquinone",
+      "otherNames": [
+        "Coenzyme Q10"
+      ],
+      "type": "support",
+      "note": "Helps keep the product from going bad in air.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/38807"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "coconut-fruit-extract",
+      "name": "Coconut fruit extract",
+      "otherNames": [
+        "Cocos nucifera fruit extract",
+        "Cocos nucifera (coconut) fruit extract"
+      ],
+      "type": "support",
+      "note": "A plant extract used to condition skin.",
+      "details": "Any plant can bother some people, so try a small spot first.",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/55633"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "carrot-root-extract",
+      "name": "Carrot root extract",
+      "otherNames": [
+        "Daucus carota sativa root extract",
+        "Daucus carota sativa (carrot) root extract"
+      ],
+      "type": "support",
+      "note": "A plant extract used to condition skin.",
+      "details": "Any plant can bother some people, so try a small spot first.",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/55585"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "turmeric-root-extract",
+      "name": "Turmeric root extract",
+      "otherNames": [
+        "Curcuma longa root extract",
+        "Curcuma longa (turmeric) root extract"
+      ],
+      "type": "support",
+      "note": "A plant extract used to condition skin.",
+      "details": "Any plant can bother some people, so try a small spot first.",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/75441"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "guava-fruit-extract",
+      "name": "Guava fruit extract",
+      "otherNames": [
+        "Psidium guajava fruit extract"
+      ],
+      "type": "support",
+      "note": "A plant extract used to condition skin.",
+      "details": "Any plant can bother some people, so try a small spot first.",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/58687"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "vanilla-fruit-extract",
+      "name": "Vanilla fruit extract",
+      "otherNames": [
+        "Vanilla planifolia fruit extract"
+      ],
+      "type": "support",
+      "note": "A plant extract used to condition skin.",
+      "details": "Any plant can bother some people, so try a small spot first.",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/60035"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "feverfew-extract",
+      "name": "Feverfew extract",
+      "otherNames": [
+        "Chrysanthemum parthenium extract",
+        "Chrysanthemum parthenium (feverfew) extract"
+      ],
+      "type": "support",
+      "note": "A plant extract used to condition skin.",
+      "details": "Any plant can bother some people, so try a small spot first.",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/32692"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "passion-fruit-extract",
+      "name": "Passion fruit extract",
+      "otherNames": [
+        "Passiflora incarnata fruit extract"
+      ],
+      "type": "support",
+      "note": "A plant extract used to condition skin.",
+      "details": "Any plant can bother some people, so try a small spot first.",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/35857"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "ginkgo-leaf-extract",
+      "name": "Ginkgo leaf extract",
+      "otherNames": [
+        "Ginkgo biloba leaf extract"
+      ],
+      "type": "support",
+      "note": "A plant extract used to condition skin.",
+      "details": "Any plant can bother some people, so try a small spot first.",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/56174"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "neem-flower-extract",
+      "name": "Neem flower extract",
+      "otherNames": [
+        "Melia azadirachta flower extract"
+      ],
+      "type": "support",
+      "note": "A plant extract used to condition skin.",
+      "details": "Any plant can bother some people, so try a small spot first.",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/57847"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "neem-leaf-extract",
+      "name": "Neem leaf extract",
+      "otherNames": [
+        "Melia azadirachta leaf extract"
+      ],
+      "type": "support",
+      "note": "A plant extract used to condition skin.",
+      "details": "Any plant can bother some people, so try a small spot first.",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/78090"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "avocado-fruit-extract",
+      "name": "Avocado fruit extract",
+      "otherNames": [
+        "Persea gratissima fruit extract",
+        "Persea gratissima (avocado) fruit extract"
+      ],
+      "type": "support",
+      "note": "A plant extract used to condition skin.",
+      "details": "Any plant can bother some people, so try a small spot first.",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/59096"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "glycyrrhiza-inflata-root-extract",
+      "name": "Glycyrrhiza inflata root extract",
+      "otherNames": [],
+      "type": "support",
+      "note": "A plant extract used to condition skin.",
+      "details": "Any plant can bother some people, so try a small spot first.",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/56466"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "tea-oil-camellia-leaf-extract",
+      "name": "Tea oil camellia leaf extract",
+      "otherNames": [
+        "Camellia oleifera leaf extract"
+      ],
+      "type": "support",
+      "note": "A plant extract used to condition skin.",
+      "details": "Any plant can bother some people, so try a small spot first.",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/55215"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "acai-fruit-extract",
+      "name": "Acai fruit extract",
+      "otherNames": [
+        "Euterpe oleracea fruit extract"
+      ],
+      "type": "support",
+      "note": "A plant extract used to condition skin.",
+      "details": "Any plant can bother some people, so try a small spot first.",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/56058"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "carrot-seed-oil",
+      "name": "Carrot seed oil",
+      "otherNames": [
+        "Daucus carota sativa seed oil",
+        "Daucus carota sativa (carrot) seed oil"
+      ],
+      "type": "support",
+      "note": "A plant oil or butter that softens skin.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/55589"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "raspberry-seed-oil",
+      "name": "Raspberry seed oil",
+      "otherNames": [
+        "Rubus idaeus seed oil",
+        "Rubus idaeus (raspberry) seed oil"
+      ],
+      "type": "support",
+      "note": "A plant oil or butter that softens skin.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/59449"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "apricot-kernel-oil",
+      "name": "Apricot kernel oil",
+      "otherNames": [
+        "Prunus armeniaca kernel oil",
+        "Prunus armeniaca (apricot) kernel oil"
+      ],
+      "type": "support",
+      "note": "A plant oil or butter that softens skin.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/78931"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "camellia-seed-oil",
+      "name": "Camellia seed oil",
+      "otherNames": [
+        "Camellia japonica seed oil"
+      ],
+      "type": "support",
+      "note": "A plant oil or butter that softens skin.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/55212"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "evening-primrose-oil",
+      "name": "Evening primrose oil",
+      "otherNames": [
+        "Oenothera biennis oil",
+        "Oenothera biennis (evening primrose) oil"
+      ],
+      "type": "support",
+      "note": "A plant oil or butter that softens skin.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/35639"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "rapeseed-oil",
+      "name": "Rapeseed oil",
+      "otherNames": [
+        "Brassica campestris seed oil",
+        "Brassica campestris (rapeseed) seed oil"
+      ],
+      "type": "support",
+      "note": "A plant oil or butter that softens skin.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/54951"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "hydrolyzed-silk",
+      "name": "Hydrolyzed silk",
+      "otherNames": [],
+      "type": "support",
+      "note": "Small pieces of protein, used to condition skin or hair.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/34459"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "hydrolyzed-vegetable-protein",
+      "name": "Hydrolyzed vegetable protein",
+      "otherNames": [],
+      "type": "support",
+      "note": "Small pieces of protein, used to condition skin or hair.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/76679"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "beta-carotene",
+      "name": "Beta-carotene",
+      "otherNames": [],
+      "type": "support",
+      "note": "Used to condition skin.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/32173"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "lactobacillus",
+      "name": "Lactobacillus",
+      "otherNames": [],
+      "type": "support",
+      "note": "Used to condition skin.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/84107"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "3-o-ethyl-ascorbic-acid",
+      "name": "3-O-ethyl ascorbic acid",
+      "otherNames": [],
+      "type": "support",
+      "note": "Used to condition skin.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/84672"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "biosaccharide-gum-1",
+      "name": "Biosaccharide gum-1",
+      "otherNames": [],
+      "type": "support",
+      "note": "Used to condition skin.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/32187"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "inulin",
+      "name": "Inulin",
+      "otherNames": [],
+      "type": "support",
+      "note": "Used to condition skin.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/56723"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "sodium-levulinate",
+      "name": "Sodium levulinate",
+      "otherNames": [],
+      "type": "support",
+      "note": "Used to condition skin.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/37948"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "levulinic-acid",
+      "name": "Levulinic acid",
+      "otherNames": [],
+      "type": "support",
+      "note": "Used to condition skin.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/35007"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "pantolactone",
+      "name": "Pantolactone",
+      "otherNames": [],
+      "type": "support",
+      "note": "Used to condition skin.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/56935"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "carnosine",
+      "name": "Carnosine",
+      "otherNames": [],
+      "type": "support",
+      "note": "Used to condition skin.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/55088"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "asiaticoside",
+      "name": "Asiaticoside",
+      "otherNames": [],
+      "type": "support",
+      "note": "Used to condition skin.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/54535"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "madecassic-acid",
+      "name": "Madecassic acid",
+      "otherNames": [],
+      "type": "support",
+      "note": "Used to condition skin.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/57486"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "asiatic-acid",
+      "name": "Asiatic acid",
+      "otherNames": [],
+      "type": "support",
+      "note": "Used to condition skin.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/32009"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "copper-gluconate",
+      "name": "Copper gluconate",
+      "otherNames": [],
+      "type": "support",
+      "note": "Used to condition skin.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/33028"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "zinc-gluconate",
+      "name": "Zinc gluconate",
+      "otherNames": [],
+      "type": "support",
+      "note": "Used to condition skin.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/38961"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "palmitoyl-tripeptide-5",
+      "name": "Palmitoyl tripeptide-5",
+      "otherNames": [],
+      "type": "support",
+      "note": "Used to condition skin.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/56920"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "palmitoyl-pentapeptide-4",
+      "name": "Palmitoyl pentapeptide-4",
+      "otherNames": [],
+      "type": "support",
+      "note": "Used to condition skin.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/56913"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "glycyrrhetinic-acid",
+      "name": "Glycyrrhetinic acid",
+      "otherNames": [],
+      "type": "support",
+      "note": "Used to condition skin.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/34152"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "bakuchiol",
+      "name": "Bakuchiol",
+      "otherNames": [],
+      "type": "support",
+      "note": "Used to condition skin.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/32053"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "honey",
+      "name": "Honey",
+      "otherNames": [],
+      "type": "support",
+      "note": "Used to condition skin.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/92416"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "butylphenyl-methylpropional",
+      "name": "Butylphenyl methylpropional",
+      "otherNames": [
+        "Lilial"
+      ],
+      "type": "allergen",
+      "note": "A scent ingredient. Some people's skin reacts to it.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/31735"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "benzaldehyde",
+      "name": "Benzaldehyde",
+      "otherNames": [],
+      "type": "allergen",
+      "note": "A scent ingredient. Some people's skin reacts to it.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/74599"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "menthyl-lactate",
+      "name": "Menthyl lactate",
+      "otherNames": [],
+      "type": "allergen",
+      "note": "Used for its scent. Scents are a common cause of skin reactions.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/78159"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "orange-peel-extract",
+      "name": "Orange peel extract",
+      "otherNames": [
+        "Citrus aurantium dulcis peel extract",
+        "Citrus aurantium dulcis (orange) peel extract"
+      ],
+      "type": "allergen",
+      "note": "Used for its scent. Scents are a common cause of skin reactions.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/75215"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "lemon-fruit-extract",
+      "name": "Lemon fruit extract",
+      "otherNames": [
+        "Citrus limon fruit extract",
+        "Citrus limon (lemon) fruit extract"
+      ],
+      "type": "allergen",
+      "note": "Used for its scent. Scents are a common cause of skin reactions.",
+      "details": "",
+      "terms": [],
+      "sources": [
+        {
+          "title": "EU ingredient list (CosIng)",
+          "url": "https://ec.europa.eu/growth/tools-databases/cosing/details/85114"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "hydrocolloid",
+      "name": "Hydrocolloid",
+      "otherNames": [
+        "Hydrocolloid dressing"
+      ],
+      "type": "support",
+      "note": "The soft pad in a pimple patch. It covers the spot and soaks up fluid.",
+      "details": "It has no acne medicine in it unless the label lists one. Do not put it on damaged or broken skin.",
+      "terms": [],
+      "sources": [
+        {
+          "title": "Journal of Clinical Medicine: Review of hydrocolloids in dermatology",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11856799/"
+        }
+      ],
+      "lastChecked": null,
+      "status": "needs_review"
+    },
+    {
+      "id": "willow-bark-extract",
+      "name": "Willow bark extract",
+      "otherNames": [
+        "Salix alba bark extract",
+        "Salix alba (willow) bark extract",
+        "Salix nigra bark extract",
+        "Salix nigra (willow) bark extract"
+      ],
+      "type": "support",
+      "note": "From willow trees. It is naturally related to aspirin.",
+      "details": "If you are allergic to aspirin, ask a pharmacist first.",
+      "terms": [],
+      "sources": [
+        {
+          "title": "Memorial Sloan Kettering: Willow bark",
+          "url": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/willow-bark"
         }
       ],
       "lastChecked": null,
